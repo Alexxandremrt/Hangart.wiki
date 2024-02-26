@@ -8,7 +8,9 @@ The HangArt est donc un moyen pour vous de montrez au monde entier vos œuvres d
 
 ### Modele
 présentation, expérience intérêt avec l'informatique
-contribution jusqu'a la version alpha
+
+contribution jusqu'à la version alpha
+
 futur contribution
 
 ### Alexandre Martin

@@ -6,13 +6,6 @@ The HangArt est donc un moyen pour vous de montrez au monde entier vos œuvres d
 
 ## Les HangArtists !
 
-### Modele
-présentation, expérience intérêt avec l'informatique
-
-contribution jusqu'à la version alpha
-
-futur contribution
-
 ### Alexandre Martin
 blabla
 

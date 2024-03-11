@@ -13,7 +13,7 @@ Pour ce projet, j'ai commencer à créer le git, ensuite avec Noémie nous avons
 
 Contributions: possibilité de dessiner dans l'espace, de se déplacer avec celui-ci tout en continuant de dessiner
 
-Futures contributions: charger des oeuvres non personnelles, les exposer, 
+Futures contributions: charger des oeuvres non personnelles, les exposer, avoir la possibilité de se déplacer dans le hangar des autres
 
 
 ### Noémie Dubois

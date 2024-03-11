@@ -12,16 +12,16 @@ L'informatique prends une grande place dans ma vie depuis petit étant donné qu
 Pour ce projet, j'ai commencer à créer le git, ensuite avec Noémie nous avons trouvé un hangar sur l'assets store que nous avons agencé à notre goût. Par la suite j'ai fait pour que l'utilisateur puisse se déplacer et bouger les mains. Pour finir j'ai ajouter une nouvelle scène qui est l'accueil du jeu.
 
 
-Futures contributions: charger des oeuvres non personnelles, les exposer, avoir la possibilité de se déplacer dans le hangar des autres
+Futures contributions: charger des œuvres non personnelles, les exposer, avoir la possibilité de se déplacer dans le hangar des autres
 
 
 ### Noémie Dubois
 J'ai découvert le monde de l'informatique très tôt grâce a mon grand frère, j'ai ensuite continuer dans cette voie, que se soit par les jeux vidéo ou par les études. J'ai notamment pus découvrir la réalité augmenter durant ma première année de classe préparatoire en école d'ingénieur en informatique. Cette découverte s'est fait à travers la réalisation d'un simple jeu mobile.
 
 Pour ce projet, j'ai commencer en premier lieu à faire la mise en page du Wiki afin que se soit le plus clair possible. Par la suite, il a fallut chercher notre fameux hangar. Comme nous n'avions pas assez de compétence en modélisation 3D, nous avons récupérer des assets.
-Ensuite, avec Alexandre nous avons commencer la création du pinceau. La première chose à faire était de pouvoir l'attraper. Apres quelque réflexion on s'est rendu compte qu'il n'y avais pas le besoin d'attraper l'objet mais de simplement pouvoir dessiner.
+Ensuite, avec Alexandre nous avons commencer la création du pinceau. La première chose à faire était de pouvoir l'attraper. Apres quelque réflexion on s'est rendu compte qu'il n'y avais pas le besoin d'attraper l'objet mais de simplement pouvoir dessiner. Nous avons donc crée un script associer a notre pinceau qui nous permet de dessiner et changer de couleur.
 
-Futures contributions: enregistrer le dessin, exposer ses oeuvres 
+Futures contributions: ajouter des pinceaux/ couleurs/ matières, enregistrer le dessin, exposer ses œuvres 
 
 
 

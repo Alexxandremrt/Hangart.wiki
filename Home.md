@@ -31,7 +31,7 @@ En 2 -ème année à l’EPITA, une école d’ingénieur en informatique de Fra
 
 Ainsi notre projet, combine cette curiosité et notre intérêt commun, l’art ; ce projet, The Hangart et un jeu en VR qui permet à l’utilisateur, à travers un casque VR, de se balader dans un hangar où sont exposées une multitude d'œuvres qu’il peut sélectionner selon ses préférences. Ces pièces peuvent être des œuvres renommées ou des créations personnelles, car il a la possibilité de concevoir ses propres chefs-d'œuvre grâce au mode de création disponible via les manettes.
 
-Contributions: création de l'écran d'accueil et aide pour Noémie et Alexandre en ce qui concerne la possibilité de dessiner avec le crayon dans l'espace. 
+Contributions: édit du wiki, création de l'écran d'accueil et aide pour Noémie et Alexandre en ce qui concerne la possibilité de dessiner avec le crayon dans l'espace. 
  
 Futures contributions: possibilité de dessiner de la  main gauche, dessiner en ayant besoin de cliquer sur un bouton
 

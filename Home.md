@@ -7,7 +7,9 @@ The HangArt est donc un moyen pour vous de montrez au monde entier vos œuvres d
 ## Les HangArtists !
 
 ### Alexandre Martin
-blabla
+L'informatique prends une grande place dans ma vie depuis petit étant donné que j'ai un père dans l'informatique et que j'ai grandi dans les jeux vidéos. Ensuite j'ai décidé de poursuivre mes études dans cette voie.
+
+Pour ce projet, j'ai commencer à créer le git, ensuite avec Noémie nous avons trouvé un hangar sur l'assets store que nous avons agencé à notre goût. Par la suite j'ai fait pour que l'utilisateur puisse se déplacer et bouger les mains. Pour finir j'ai ajouter une nouvelle scène qui est l'accueil du jeu.
 
 ### Noémie Dubois
 J'ai découvert le monde de l'informatique très tôt grâce a mon grand frère, j'ai ensuite continuer dans cette voie, que se soit par les jeux vidéo ou par les études. J'ai notamment pus découvrir la réalité augmenter durant ma première année de classe préparatoire en école d'ingénieur en informatique. Cette découverte s'est fait à travers la réalisation d'un simple jeu mobile.

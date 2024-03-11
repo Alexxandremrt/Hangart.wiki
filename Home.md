@@ -11,17 +11,33 @@ L'informatique prends une grande place dans ma vie depuis petit étant donné qu
 
 Pour ce projet, j'ai commencer à créer le git, ensuite avec Noémie nous avons trouvé un hangar sur l'assets store que nous avons agencé à notre goût. Par la suite j'ai fait pour que l'utilisateur puisse se déplacer et bouger les mains. Pour finir j'ai ajouter une nouvelle scène qui est l'accueil du jeu.
 
+Contributions: possibilité de dessiner dans l'espace, de se déplacer avec celui-ci tout en continuant de dessiner
+
+Futures contributions: charger des oeuvres non personnelles, les exposer, 
+
+
 ### Noémie Dubois
 J'ai découvert le monde de l'informatique très tôt grâce a mon grand frère, j'ai ensuite continuer dans cette voie, que se soit par les jeux vidéo ou par les études. J'ai notamment pus découvrir la réalité augmenter durant ma première année de classe préparatoire en école d'ingénieur en informatique. Cette découverte s'est fait à travers la réalisation d'un simple jeu mobile.
 
 Pour ce projet, j'ai commencer en premier lieu à faire la mise en page du Wiki afin que se soit le plus clair possible. Par la suite, il a fallut chercher notre fameux hangar. Comme nous n'avions pas assez de compétence en modélisation 3D, nous avons récupérer des assets.
 Ensuite, avec Alexandre nous avons commencer la création du pinceau. La première chose à faire était de pouvoir l'attraper. Apres quelque réflexion on s'est rendu compte qu'il n'y avais pas le besoin d'attraper l'objet mais de simplement pouvoir dessiner.
 
+Contributions: création de l'écran d'accueil, possibilité de tenir le crayon de la main droite 
+
+
+Futures contributions: enregistrer le dessin, exposer ses oeuvres 
+
+
+
 ### Alexia Gnanassegarane
 
 En 2 -ème année à l’EPITA, une école d’ingénieur en informatique de France. J’ai créé en équipe un jeu vidéo mix 3D et 2D sur Unity. J’ai beaucoup plus aimé le côté 3D de mon  jeu et depuis ce temps là je voulais créer un jeu vidéo en réalité virtuelle, mais je n’ai pas eu le temps de concrétiser ce projet d’informatique spatiale, opportunité  qu’offre ce projet. 
 
 Ainsi notre projet, combine cette curiosité et notre intérêt commun, l’art ; ce projet, The Hangart et un jeu en VR qui permet à l’utilisateur, à travers un casque VR, de se balader dans un hangar où sont exposées une multitude d'œuvres qu’il peut sélectionner selon ses préférences. Ces pièces peuvent être des œuvres renommées ou des créations personnelles, car il a la possibilité de concevoir ses propres chefs-d'œuvre grâce au mode de création disponible via les manettes.
+
+Contributions: création du hangar, possibilité de se déplacer 
+ 
+Futures contributions: possibilité de dessiner de la  main gauche, dessiner en ayant besoin de cliquer sur un bouton
 
 
 

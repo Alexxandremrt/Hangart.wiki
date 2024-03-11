@@ -17,7 +17,13 @@ J'ai découvert le monde de l'informatique très tôt grâce a mon grand frère,
 Pour ce projet, j'ai commencer en premier lieu à faire la mise en page du Wiki afin que se soit le plus clair possible. Par la suite, il a fallut chercher notre fameux hangar. Comme nous n'avions pas assez de compétence en modélisation 3D, nous avons récupérer des assets.
 Ensuite, avec Alexandre nous avons commencer la création du pinceau. La première chose à faire était de pouvoir l'attraper. Apres quelque réflexion on s'est rendu compte qu'il n'y avais pas le besoin d'attraper l'objet mais de simplement pouvoir dessiner.
 
-## Alexia
-blabla
+## Alexia Gnanassegarane
+
+En 2 -ème année à l’EPITA, une école d’ingénieur en informatique de France. J’ai créé en équipe un jeu vidéo mix 3D et 2D sur Unity. J’ai beaucoup plus aimé le côté 3D de mon  jeu et depuis ce temps là je voulais créer un jeu vidéo en réalité virtuelle, mais je n’ai pas eu le temps de concrétiser ce projet d’informatique spatiale, opportunité  qu’offre ce projet. 
+
+Ainsi notre projet, combine cette curiosité et notre intérêt commun, l’art ; ce projet, The Hangart et un jeu en VR qui permet à l’utilisateur, à travers un casque VR, de se balader dans un hangar où sont exposées une multitude d'œuvres qu’il peut sélectionner selon ses préférences. Ces pièces peuvent être des œuvres renommées ou des créations personnelles, car il a la possibilité de concevoir ses propres chefs-d'œuvre grâce au mode de création disponible via les manettes.
+
+
+
 
 

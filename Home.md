@@ -4,6 +4,20 @@ The HangArt est une application de réalité virtuelle qui permet de réaliser v
 
 The HangArt est donc un moyen pour vous de montrez au monde entier vos œuvres d'art afin de faire découvrir au autre votre talent.
 
+## Version Alpha
+
+Un menu d'accueil permet à l'utilisateur de lancer un premier hangar. Le joueur a ensuite dans sa main droite un pinceau, il peux dessiner avec celui-ci, régler la largeur de la peinture et changer la couleur (change la couleur de tout les traits poser =» a régler).
+
+## Version Beta
+
+- régler le problème du changement de couleur =»
+- exporter des dessins extérieur (d'autres personnes) et les placer dans le hangar =»
+- avoir plus de pinceau (rond, plume, motifs…) =»
+- possibilité de dessiner de la main gauche =»
+- enregistrer ses propres dessins pour les partagés… =»
+- dessiner en 2D =»
+
+
 ## Les HangArtists !
 
 ### Alexandre Martin

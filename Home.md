@@ -1,21 +1,31 @@
 # Bienvenue sur la page Wiki de the HangArt !
 
-The HangArt est une application de réalité virtuelle qui permet de réaliser vos propres œuvres que se soit en 3D ou 2D afin de les exposés dans votre propre hangar. Vous pouvez également visiter le hangar de vos amis ou bien de bien d'autre personne qui ont exposée leur œuvres.
-
-The HangArt est donc un moyen pour vous de montrez au monde entier vos œuvres d'art afin de faire découvrir au autre votre talent.
+The HangArt est une application de réalité virtuelle qui permet de réaliser vos propres œuvres en 3D afin de les exposés dans votre propre hangar. Votre Hangart deviens donc un musé avec de superbe œuvres que vous pouvez faire découvrir à vos amis.
 
 ## Version Alpha
 
 Un menu d'accueil permet à l'utilisateur de lancer un premier hangar. Le joueur a ensuite dans sa main droite un pinceau, il peux dessiner avec celui-ci, régler la largeur de la peinture et changer la couleur (change la couleur de tout les traits poser =» a régler).
 
 ## Version Beta
+ 
+La mise en place de jeu sur le casque à  été plus difficile que prévu et nous à donner beaucoup de retard, nous avons du reprendre une grande partie du code. Le problème de la couleur à été régler, nos pouvons donc changer de couleurs en appuyant sur un touche. Importation à été fonctionnelle mais trop difficulté d'utilisation (position et taille de l'objet importer), donc pas mis en place dans l'application. Enfin, suite au avis récupéré avec les tests de personnes extérieurs, nous avons grandement améliorer l'aspect visuel du hangar, rendant un nouvel aspect de visite de musé dans notre application.
 
-- régler le problème du changement de couleur =»
-- exporter des dessins extérieur (d'autres personnes) et les placer dans le hangar =»
-- avoir plus de pinceau (rond, plume, motifs…) =»
-- possibilité de dessiner de la main gauche =»
-- enregistrer ses propres dessins pour les partagés… =»
-- dessiner en 2D =»
+
+## Version Finale
+
+
+## Caractéristiques
+
+- Déplacement dans tout l’espaces ainsi que tourner sur nous même pour changer notre champ de vision.
+- Dessin en 3D en appuyant sur la manette droite.
+- Changement de couleur grâce à la manette gauche.
+- Mise en place d'un décors de musé dans le hangar.
+
+= Mise en place de menu avec le casque.
+= Rajout de couleurs
+= Rajout de différents style de pinceau
+= Mise en place d'un sauvegarde pour quitter/revenir sur l'appli
+
 
 
 ## Les HangArtists !

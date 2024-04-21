@@ -21,12 +21,6 @@ La mise en place de jeu sur le casque à  été plus difficile que prévu et nou
 - Changement de couleur grâce à la manette gauche.
 - Mise en place d'un décors de musé dans le hangar.
 
-= Mise en place de menu avec le casque.
-= Rajout de couleurs
-= Rajout de différents style de pinceau
-= Mise en place d'un sauvegarde pour quitter/revenir sur l'appli
-
-
 
 ## Les HangArtists !
 
